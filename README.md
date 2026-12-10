@@ -10,8 +10,8 @@ A collection of seminar papers and presentations from my bachelor's and master's
 
 | Topic | Focus / Architecture | Year | Materials |
 | :--- | :--- | :--- | :--- |
-| Brain Tumor Detection | Model comparison & Mamba architecture | [2025] | [Paper](./mamba-brain-tumor-detection/seminar-paper.pdf) / [Slides](./mamba-brain-tumor-detection/seminar-presentation.pdf) |
-| Tuberculosis Detection | Model comparison & Transformer architecture | [2026] | [Paper](./transformer-tuberculosis-detection/seminar-paper.pdf) / [Slides](./transformer-tuberculosis-detection/seminar-presentation.pdf) |
+| Tuberculosis Detection | Model comparison & Transformer architecture | [2025] | [Paper](./transformer-tuberculosis-detection/seminar-paper.pdf) / [Slides](./transformer-tuberculosis-detection/seminar-presentation.pdf) |
+| Brain Tumor Detection | Model comparison & Mamba architecture | [2026] | [Paper](./mamba-brain-tumor-detection/seminar-paper.pdf) / [Slides](./mamba-brain-tumor-detection/seminar-presentation.pdf) |
 
 ---
 
